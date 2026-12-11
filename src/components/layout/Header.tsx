@@ -31,7 +31,7 @@ export function Header() {
     const currentLanguage = isPortuguese ? LANGUAGES[0] : LANGUAGES[1];
 
     return (
-        <header className="navbar bg-base-100 sticky top-0 z-50 px-4 border-b border-b-base-200">
+        <header className="navbar bg-base-100 sticky top-0 z-50 px-4 border-b border-b-base-300">
             <div className="navbar-start">
                 <div className="dropdown lg:hidden">
                     <button

@@ -5,5 +5,9 @@
         "experience": "Experiência",
         "projects": "Projetos",
         "contributions": "Contribuições"
+    },
+    "hero": {
+        "role": "Desenvolvedor .NET Fullstack",
+        "bio": "Sou desenvolvedor .NET fullstack. Construo APIs com ASP.NET, apps desktop com WPF, WinUI e Avalonia, e front-end com React. Meu foco é entregar o melhor possível com os recursos disponíveis."
     }
 }
