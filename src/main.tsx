@@ -7,6 +7,7 @@ import "@fontsource/poppins/400.css";
 import "@fontsource/poppins/500.css";
 import "@fontsource/poppins/600.css";
 import "@fontsource/poppins/700.css";
+import "./i18n/i18n.ts"
 
 createRoot(document.getElementById("root")!).render(
     <StrictMode>
