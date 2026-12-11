@@ -1,4 +1,5 @@
 # Commit Rules
+
 - Use Conventional Commits.
 - One commit per logical change.
 - Do not mix formatting changes with logical changes.
@@ -7,12 +8,15 @@
 - Commit requests apply only to current worktree changes, not future ones.
 
 # Project
+
 Portfolio application.
 
 ## Stack
+
 React, Vite, Tailwind CSS, DaisyUI
 
 ## Folder Structure
+
 ```text
 .
 └── root/
