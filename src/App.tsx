@@ -1,10 +1,10 @@
-import { useTranslation } from "react-i18next";
+import { Header } from "./components/layout/Header";
 
 export default function App() {
-    const {t} = useTranslation()
     return (
         <div>
-            <h1>{t("greetings")}</h1>
+            <Header />
+            <main />
         </div>
     );
 }

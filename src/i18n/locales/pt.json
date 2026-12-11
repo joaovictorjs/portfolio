@@ -1,3 +1,9 @@
 {
-    "greetings": "Olá mundo"
+    "nav": {
+        "about": "Sobre",
+        "skills": "Habilidades",
+        "experience": "Experiência",
+        "projects": "Projetos",
+        "contributions": "Contribuições"
+    }
 }

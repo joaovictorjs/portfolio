@@ -1,3 +1,9 @@
 {
-    "greetings": "Hello World"
+    "nav": {
+        "about": "About",
+        "skills": "Skills",
+        "experience": "Experience",
+        "projects": "Projects",
+        "contributions": "Contributions"
+    }
 }
