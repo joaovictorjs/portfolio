@@ -1,0 +1,8 @@
+# Ignore artifacts:
+build
+coverage
+dist
+
+.agents
+node_modules
+public
