@@ -35,5 +35,33 @@
             "frontend": "Frontend"
         },
         "restApis": "REST APIs"
+    },
+    "experience": {
+        "title": "Experience",
+        "role": "Fullstack .NET Developer",
+        "company": "Zeus Automação",
+        "period": "May 2024 — Present",
+        "activities": [
+            {
+                "title": "Full Stack & API Development",
+                "description": "Development and maintenance of web applications and APIs (RESTful and GraphQL) using C#, .NET, and ASP.NET Core on the backend, integrated with dynamic and reactive interfaces in React.js and TypeScript."
+            },
+            {
+                "title": "Systems & E-commerce Integration",
+                "description": "Architecture and implementation of the integration between the internal ERP and the Nuvemshop platform, automating data synchronization flows such as products, images, and inventory."
+            },
+            {
+                "title": "Electronic Fiscal Documents",
+                "description": "Maintenance and evolution of applications focused on issuing and managing fiscal documents, with an emphasis on Electronic Manifest of Fiscal Documents (MDF-e) and tax business rules."
+            },
+            {
+                "title": "Performance & Memory Management",
+                "description": "Memory consumption analysis and diagnostics using dotMemory, identifying memory leaks and optimizing resource allocation in .NET applications."
+            },
+            {
+                "title": "Database Optimization",
+                "description": "Mapping and refactoring of complex SQL queries, reducing request response times and improving overall system performance."
+            }
+        ]
     }
 }
