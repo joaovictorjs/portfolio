@@ -9,5 +9,31 @@
     "hero": {
         "role": "Fullstack .NET Developer",
         "bio": "I'm a fullstack .NET developer. I build APIs with ASP.NET, desktop apps with WPF, WinUI, and Avalonia, and front-ends with React. My focus is delivering the best possible results with the available resources."
+    },
+    "about": {
+        "title": "About",
+        "description": "I'm a fullstack .NET developer currently working full-time at Zeus Automação. Alongside my work, I'm pursuing a bachelor's degree in Artificial Intelligence and live in Itabaiana - SE, Brazil.",
+        "location": {
+            "label": "Location",
+            "value": "Itabaiana - SE, Brazil"
+        },
+        "education": {
+            "label": "Education",
+            "value": "B.Sc. in Artificial Intelligence"
+        },
+        "work": {
+            "label": "Work",
+            "role": "Full-time developer at"
+        }
+    },
+    "skills": {
+        "title": "Skills",
+        "areas": {
+            "backend": "Backend",
+            "database": "Database",
+            "devops": "DevOps & Tools",
+            "frontend": "Frontend"
+        },
+        "restApis": "REST APIs"
     }
 }
