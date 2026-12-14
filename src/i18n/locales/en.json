@@ -63,5 +63,20 @@
                 "description": "Mapping and refactoring of complex SQL queries, reducing request response times and improving overall system performance."
             }
         ]
+    },
+    "projects": {
+        "title": "Projects",
+        "viewRepo": "View repository",
+        "visitSite": "Go to site",
+        "items": {
+            "gerador-chave-dfe": {
+                "title": "DFe Key Generator",
+                "description": "Access key generator for electronic fiscal documents (DF-e)"
+            },
+            "formix": {
+                "title": "Formix",
+                "description": "A form builder and runner for parameterized SQL queries"
+            }
+        }
     }
 }

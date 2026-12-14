@@ -63,5 +63,20 @@
                 "description": "Mapeamento e refatoração de consultas SQL complexas, reduzindo o tempo de resposta das requisições e aprimorando a performance geral dos sistemas."
             }
         ]
+    },
+    "projects": {
+        "title": "Projetos",
+        "viewRepo": "Ver repositório",
+        "visitSite": "Ir para o site",
+        "items": {
+            "gerador-chave-dfe": {
+                "title": "Gerador de chaves DFe",
+                "description": "Gerador de chave de acesso de documentos fiscais eletrônicos"
+            },
+            "formix": {
+                "title": "Formix",
+                "description": "Um construtor e executor de formulários para consultas SQL parametrizadas"
+            }
+        }
     }
 }
