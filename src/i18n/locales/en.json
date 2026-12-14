@@ -78,5 +78,25 @@
                 "description": "A form builder and runner for parameterized SQL queries"
             }
         }
+    },
+    "contributions": {
+        "title": "Contributions",
+        "contributionLabel": "My contribution",
+        "viewRepo": "View repository",
+        "viewPrs": "View pull requests",
+        "items": {
+            "dfe-net": {
+                "description": "Library for generating Brazilian electronic invoices (NF-e 2.0, 3.10, 4.0 and NFC-e 3.10, 4.0) and consuming SEFAZ web services.",
+                "contribution": "Bug fixes and implementation of key features to support the Brazilian tax reform."
+            },
+            "wildest-card": {
+                "description": "Tiny wildcard library written in a single header file without any dependencies.",
+                "contribution": "Set up the build system, fixed the \"multi definitions error\" bug, and updated the README.md."
+            },
+            "skola": {
+                "description": "A local-first spaced-repetition flashcard PWA.",
+                "contribution": "Added Brazilian Portuguese (PT-BR) language support."
+            }
+        }
     }
 }

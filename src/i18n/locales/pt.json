@@ -78,5 +78,25 @@
                 "description": "Um construtor e executor de formulários para consultas SQL parametrizadas"
             }
         }
+    },
+    "contributions": {
+        "title": "Contribuições",
+        "contributionLabel": "Minha contribuição",
+        "viewRepo": "Ver repositório",
+        "viewPrs": "Ver pull requests",
+        "items": {
+            "dfe-net": {
+                "description": "Biblioteca para geração de NF-e (2.0, 3.10 e 4.0) e NFC-e (3.10 e 4.0) e consumo dos serviços da SEFAZ.",
+                "contribution": "Correção de bugs e adição de recursos importantes para suportar a reforma tributária."
+            },
+            "wildest-card": {
+                "description": "Biblioteca minimalista de wildcards escrita em um único arquivo de cabeçalho (.h), sem dependências.",
+                "contribution": "Configurei o build system, resolvi o bug \"multi definitions error\" e ajustei o README.md."
+            },
+            "skola": {
+                "description": "PWA local-first de flashcards com repetição espaçada.",
+                "contribution": "Adicionei suporte ao idioma Português (PT-BR)."
+            }
+        }
     }
 }
