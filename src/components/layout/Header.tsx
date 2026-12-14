@@ -9,7 +9,6 @@ const NAV_LINKS = [
     { href: "#experience", key: "nav.experience" },
     { href: "#projects", key: "nav.projects" },
     { href: "#contributions", key: "nav.contributions" },
-    { href: "#contact", key: "nav.contact" },
 ] as const;
 
 const LANGUAGES = [
