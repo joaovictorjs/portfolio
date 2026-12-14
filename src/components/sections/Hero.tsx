@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import handsomeImg from "../../assets/handsome_0.webp";
+import { EnvelopeFill } from "../icons/EnvelopeFill";
 import { GitHub } from "../icons/GitHub";
 import { Linkedin } from "../icons/Linkedin";
 
@@ -42,6 +43,10 @@ export function Hero() {
                         >
                             <Linkedin />
                             LinkedIn
+                        </a>
+                        <a href="mailto:skai7ami@gmail.com" className="btn join-item">
+                            <EnvelopeFill />
+                            {t("contact.emailLabel")}
                         </a>
                     </div>
                 </div>

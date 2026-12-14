@@ -1,3 +1,4 @@
+import { Footer } from "./components/layout/Footer";
 import { Header } from "./components/layout/Header";
 import { About } from "./components/sections/About";
 import { Contributions } from "./components/sections/Contributions";
@@ -18,6 +19,7 @@ export default function App() {
                 <Projects />
                 <Contributions />
             </main>
+            <Footer />
         </div>
     );
 }
