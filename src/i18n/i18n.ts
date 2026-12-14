@@ -22,11 +22,12 @@ i18n.use(LanguageDetector)
         },
     });
 
-const syncHtmlLang = (lng: string) => {
+const syncDocumentMeta = (lng: string) => {
     document.documentElement.lang = lng.startsWith("pt") ? "pt-BR" : "en";
+    document.title = i18n.t("meta.title", { lng });
 };
 
-syncHtmlLang(i18n.resolvedLanguage ?? i18n.language ?? "en");
-i18n.on("languageChanged", syncHtmlLang);
+syncDocumentMeta(i18n.resolvedLanguage ?? i18n.language ?? "en");
+i18n.on("languageChanged", syncDocumentMeta);
 
 export default i18n;
