@@ -4,22 +4,23 @@
         "skills": "Skills",
         "experience": "Experience",
         "projects": "Projects",
-        "contributions": "Contributions"
+        "contributions": "Contributions",
+        "contact": "Contact"
     },
     "hero": {
         "role": "Fullstack .NET Developer",
-        "bio": "I'm a fullstack .NET developer. I build APIs with ASP.NET, desktop apps with WPF, WinUI, and Avalonia, and front-ends with React. My focus is delivering the best possible results with the available resources."
+        "bio": "I build APIs with ASP.NET, desktop apps with WPF, WinUI, and Avalonia, and front-ends with React. My focus is delivering the best possible results with the available resources."
     },
     "about": {
         "title": "About",
-        "description": "I'm a fullstack .NET developer currently working full-time at Zeus Automação. Alongside my work, I'm pursuing a bachelor's degree in Artificial Intelligence and live in Itabaiana - SE, Brazil.",
+        "description": "I'm a Fullstack .NET developer currently working full-time at Zeus Automação. Alongside my work, I'm pursuing a bachelor's degree in Artificial Intelligence at Unicesumar (in progress) and live in Itabaiana - SE, Brazil.",
         "location": {
             "label": "Location",
             "value": "Itabaiana - SE, Brazil"
         },
         "education": {
             "label": "Education",
-            "value": "B.Sc. in Artificial Intelligence"
+            "value": "B.Sc. in Artificial Intelligence at Unicesumar (in progress)"
         },
         "work": {
             "label": "Work",
@@ -31,6 +32,7 @@
         "areas": {
             "backend": "Backend",
             "database": "Database",
+            "desktop": "Desktop",
             "devops": "DevOps & Tools",
             "frontend": "Frontend"
         },
@@ -40,11 +42,11 @@
         "title": "Experience",
         "role": "Fullstack .NET Developer",
         "company": "Zeus Automação",
-        "period": "May 2024 — Present",
+        "period": "May 2024 - Present",
         "activities": [
             {
-                "title": "Full Stack & API Development",
-                "description": "Development and maintenance of web applications and APIs (RESTful and GraphQL) using C#, .NET, and ASP.NET Core on the backend, integrated with dynamic and reactive interfaces in React.js and TypeScript."
+                "title": "Fullstack & API Development",
+                "description": "Development and maintenance of web applications, REST APIs, and GraphQL services using C#, .NET, and ASP.NET Core on the backend, integrated with dynamic and reactive interfaces in React and TypeScript."
             },
             {
                 "title": "Systems & E-commerce Integration",
@@ -91,12 +93,22 @@
             },
             "wildest-card": {
                 "description": "Tiny wildcard library written in a single header file without any dependencies.",
-                "contribution": "Set up the build system, fixed the \"multi definitions error\" bug, and updated the README.md."
+                "contribution": "Set up the build system, fixed the \"multiple definitions error\" bug, and updated the README.md."
             },
             "skola": {
                 "description": "A local-first spaced-repetition flashcard PWA.",
                 "contribution": "Added Brazilian Portuguese (PT-BR) language support."
             }
         }
+    },
+    "contact": {
+        "title": "Contact",
+        "description": "Have a project, opportunity, or want to chat about .NET, React, or open source? Feel free to reach out through the channels below.",
+        "emailLabel": "Email",
+        "githubLabel": "GitHub",
+        "linkedinLabel": "LinkedIn"
+    },
+    "footer": {
+        "backToTop": "Back to top"
     }
 }

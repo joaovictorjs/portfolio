@@ -6,7 +6,7 @@ import { GitHub } from "../icons/GitHub";
 const CONTRIBUTIONS: Contribution[] = [
     {
         id: "dfe-net",
-        title: "DFe.NET",
+        title: "ZeusAutomacao/DFe.NET",
         descriptionKey: "contributions.items.dfe-net.description",
         contributionKey: "contributions.items.dfe-net.contribution",
         stack: ["C#", "WinForms"],
@@ -14,7 +14,7 @@ const CONTRIBUTIONS: Contribution[] = [
     },
     {
         id: "wildest-card",
-        title: "wildest-card",
+        title: "QtRoS/wildest-card",
         descriptionKey: "contributions.items.wildest-card.description",
         contributionKey: "contributions.items.wildest-card.contribution",
         stack: ["C"],
@@ -22,10 +22,10 @@ const CONTRIBUTIONS: Contribution[] = [
     },
     {
         id: "skola",
-        title: "skola",
+        title: "h16nning/skola",
         descriptionKey: "contributions.items.skola.description",
         contributionKey: "contributions.items.skola.contribution",
-        stack: ["TypeScript", "HTML", "CSS", "React"],
+        stack: ["SvelteKit", "Svelte", "TypeScript"],
         repoUrl: "https://github.com/h16nning/skola",
     },
 ];
@@ -34,8 +34,8 @@ export function Contributions() {
     const { t } = useTranslation();
 
     return (
-        <section id="contributions" className="bg-base-100 px-4 pt-16 sm:pt-24">
-            <div className="border-base-content/10 mx-auto max-w-5xl border-b pb-16 sm:pb-24">
+        <section id="contributions" className="bg-base-100 px-4 py-16 sm:py-24">
+            <div className="mx-auto max-w-5xl">
                 <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
                     {t("contributions.title")}
                 </h2>
@@ -77,7 +77,7 @@ export function Contributions() {
                                         {t("contributions.viewRepo")}
                                     </a>
                                     <a
-                                        href={`${item.repoUrl}/pulls?q=is%3Apr+state%3Aclosed+author%3Ajoaovictorjs`}
+                                        href={`${item.repoUrl}/pulls?q=is%3Apr+is%3Amerged+author%3Ajoaovictorjs`}
                                         target="_blank"
                                         rel="noreferrer"
                                         className="btn btn-primary btn-sm"

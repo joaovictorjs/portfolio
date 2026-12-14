@@ -27,7 +27,7 @@ export function About() {
                         href="https://zeusautomacao.com.br/"
                         target="_blank"
                         rel="noreferrer"
-                        className="link link-primary font-medium"
+                        className="link link-hover text-primary font-medium"
                     >
                         Zeus Automação
                     </a>

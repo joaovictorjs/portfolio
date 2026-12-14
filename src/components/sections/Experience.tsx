@@ -6,23 +6,23 @@ interface Activity {
     description: string;
 }
 
-const TECH_STACK = [
-    "C#",
-    ".NET",
-    "ASP.NET Core",
-    "REST",
-    "GraphQL",
-    "React.js",
-    "TypeScript",
-    "dotMemory",
-    "SQL",
-];
-
 export function Experience() {
     const { t } = useTranslation();
     const activities = t("experience.activities", {
         returnObjects: true,
     }) as Activity[];
+
+    const techStack = [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        t("skills.restApis"),
+        "GraphQL",
+        "React",
+        "TypeScript",
+        "dotMemory",
+        "SQL",
+    ];
 
     return (
         <section id="experience" className="bg-base-100 px-4 pt-16 sm:pt-24">
@@ -47,14 +47,14 @@ export function Experience() {
                                     href="https://zeusautomacao.com.br/"
                                     target="_blank"
                                     rel="noreferrer"
-                                    className="link link-primary text-sm font-medium"
+                                    className="link link-hover text-primary text-sm font-medium"
                                 >
                                     {t("experience.company")}
                                 </a>
                             </div>
 
                             <div className="mt-3 flex flex-wrap gap-2">
-                                {TECH_STACK.map((tech) => (
+                                {techStack.map((tech) => (
                                     <span key={tech} className="badge badge-ghost">
                                         {tech}
                                     </span>

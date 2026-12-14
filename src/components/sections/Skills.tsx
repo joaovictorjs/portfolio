@@ -6,15 +6,19 @@ export function Skills() {
     const skillGroups = [
         {
             title: t("skills.areas.backend"),
-            items: ["C#", "ASP.NET Core", t("skills.restApis"), "EF Core"],
+            items: ["C#", "ASP.NET Core", t("skills.restApis"), "GraphQL", "EF Core"],
         },
         {
             title: t("skills.areas.database"),
-            items: ["PostgreSQL", "MySQL / MariaDB", "SQLite"],
+            items: ["SQL", "PostgreSQL", "MySQL / MariaDB", "SQLite"],
+        },
+        {
+            title: t("skills.areas.desktop"),
+            items: ["WPF", "WinUI", "Avalonia", "WinForms"],
         },
         {
             title: t("skills.areas.devops"),
-            items: ["Docker", "Git", "GitHub", "Azure", "Oracle"],
+            items: ["Docker", "Git", "GitHub", "Azure", "Oracle Cloud", "dotMemory"],
         },
         {
             title: t("skills.areas.frontend"),

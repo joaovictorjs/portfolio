@@ -4,22 +4,23 @@
         "skills": "Habilidades",
         "experience": "Experiência",
         "projects": "Projetos",
-        "contributions": "Contribuições"
+        "contributions": "Contribuições",
+        "contact": "Contato"
     },
     "hero": {
         "role": "Desenvolvedor .NET Fullstack",
-        "bio": "Sou desenvolvedor .NET fullstack. Construo APIs com ASP.NET, apps desktop com WPF, WinUI e Avalonia, e front-end com React. Meu foco é entregar o melhor possível com os recursos disponíveis."
+        "bio": "Construo APIs com ASP.NET, apps desktop com WPF, WinUI e Avalonia, e front-end com React. Meu foco é entregar o melhor possível com os recursos disponíveis."
     },
     "about": {
         "title": "Sobre",
-        "description": "Sou desenvolvedor .NET fullstack, atuando atualmente em tempo integral na Zeus Automação. Paralelamente, faço bacharelado em Inteligência Artificial e moro em Itabaiana - SE.",
+        "description": "Sou desenvolvedor .NET Fullstack e atuo atualmente em tempo integral na Zeus Automação. Paralelamente, curso bacharelado em Inteligência Artificial pela Unicesumar (em andamento) e moro em Itabaiana - SE.",
         "location": {
             "label": "Localização",
             "value": "Itabaiana - SE"
         },
         "education": {
             "label": "Educação",
-            "value": "Bacharelado em Inteligência Artificial"
+            "value": "Bacharelado em Inteligência Artificial pela Unicesumar (em andamento)"
         },
         "work": {
             "label": "Trabalho",
@@ -31,6 +32,7 @@
         "areas": {
             "backend": "Backend",
             "database": "Banco de dados",
+            "desktop": "Desktop",
             "devops": "DevOps e ferramentas",
             "frontend": "Frontend"
         },
@@ -40,11 +42,11 @@
         "title": "Experiência",
         "role": "Desenvolvedor .NET Fullstack",
         "company": "Zeus Automação",
-        "period": "Maio 2024 — Atual",
+        "period": "Maio 2024 - Atual",
         "activities": [
             {
-                "title": "Desenvolvimento Full Stack e APIs",
-                "description": "Desenvolvimento e manutenção de aplicações web e APIs (RESTful e GraphQL) utilizando C#, .NET e ASP.NET Core no backend, integrados a interfaces dinâmicas e reativas em React.js e TypeScript."
+                "title": "Desenvolvimento Fullstack e APIs",
+                "description": "Desenvolvimento e manutenção de aplicações web, APIs REST e GraphQL utilizando C#, .NET e ASP.NET Core no backend, integrados a interfaces dinâmicas e reativas em React e TypeScript."
             },
             {
                 "title": "Integração de Sistemas e E-commerce",
@@ -91,12 +93,22 @@
             },
             "wildest-card": {
                 "description": "Biblioteca minimalista de wildcards escrita em um único arquivo de cabeçalho (.h), sem dependências.",
-                "contribution": "Configurei o build system, resolvi o bug \"multi definitions error\" e ajustei o README.md."
+                "contribution": "Configurei o build system, resolvi o bug \"multiple definitions error\" e ajustei o README.md."
             },
             "skola": {
                 "description": "PWA local-first de flashcards com repetição espaçada.",
                 "contribution": "Adicionei suporte ao idioma Português (PT-BR)."
             }
         }
+    },
+    "contact": {
+        "title": "Contato",
+        "description": "Tem um projeto, oportunidade ou quer trocar uma ideia sobre .NET, React ou open source? Fique à vontade para entrar em contato pelos canais abaixo.",
+        "emailLabel": "E-mail",
+        "githubLabel": "GitHub",
+        "linkedinLabel": "LinkedIn"
+    },
+    "footer": {
+        "backToTop": "Voltar ao topo"
     }
 }
